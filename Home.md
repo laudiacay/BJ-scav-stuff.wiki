@@ -8,7 +8,9 @@ We put useful information here- look around in the sidebar for more. The main pa
 https://www.facebook.com/groups/2740233896070555/
 
 ### Slack workspace (download the app, all comms happen here!)
-Join: https://join.slack.com/t/bj-scav/shared_invite/enQtOTA4NjU1MDIzNzMxLWYyNDQyN2U5YzE5MzVlNzQwNDMyM2UzYjBmNWNmYTRlNDgzZDgyYWUyYzY1Y2U0OGU5NWQ5YmM5MDY4NjllN2I
+https://bj-scav.slack.com/
+
+Invite link: https://join.slack.com/t/bj-scav/shared_invite/enQtOTA4NjU1MDIzNzMxLWYyNDQyN2U5YzE5MzVlNzQwNDMyM2UzYjBmNWNmYTRlNDgzZDgyYWUyYzY1Y2U0OGU5NWQ5YmM5MDY4NjllN2I
 
 ### Scav website (will be up soon, the list will be here!)
 https://scavhunt.uchicago.edu/
