@@ -1,8 +1,10 @@
 ## Welcome to the BJ Scav wiki!
 
+This wiki is still under construction.
+
 SHARE THIS PAGE/SHORTLINK: https://bjscav.laudecay.net/
 
-We put useful information here- look around in the sidebar for more. The main page has useful links for scavving.
+We put will put useful information here- look around in the sidebar for more. The main page has useful links for scavving.
 
 ### Facebook group (join for useful announcements)
 https://www.facebook.com/groups/2740233896070555/
