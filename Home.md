@@ -16,3 +16,6 @@ Invite link: https://join.slack.com/t/bj-scav/shared_invite/enQtOTA4NjU1MDIzNzMx
 
 ### Scav website (will be up soon, the list will be here!)
 https://scavhunt.uchicago.edu/
+
+### Official Scav Discord (all-scav comms happen here- not team-specific. talk directly to judges here, but please let captains know first :))
+https://discord.gg/GYx7xmS
